@@ -1,12 +1,12 @@
 {
-  "id": "pre3-0.0.8",
+  "id": "dev1-0.0.9",
   "title": {
-    "es": "Tu opinión sobre la 0.0.8 · Enemigos con intención",
-    "en": "Your take on 0.0.8 · Enemies with intent"
+    "es": "Tu opinión sobre la 0.0.9 dev.1",
+    "en": "Your thoughts on 0.0.9 dev.1"
   },
   "intro": {
-    "es": "Enemigos que piden pensar, un golem que ya no se deja aturdir, cuatro personajes nuevos y jugar con amigos lejos al instante. Son unos 3 minutos: con lo que digáis se ajusta la 0.0.9.",
-    "en": "Enemies that make you think, a golem that won't stay stunned, four new characters and instant play with faraway friends. About 3 minutes: your answers shape 0.0.9."
+    "es": "Luz propia, la primera ulti, un golem de equipo y el kit desde el principio. Son unos 3 minutos: con lo que digáis se cierra la 0.0.9.",
+    "en": "Its own light, the first ultimate, a team golem and the kit from the start. About 3 minutes: your answers shape the final 0.0.9."
   },
   "askAfterSession": true,
   "minSessionMinutes": 10,
@@ -23,7 +23,7 @@
       }
     },
     {
-      "id": "how-ended-boss",
+      "id": "how-ended",
       "type": "choice",
       "required": true,
       "text": {
@@ -76,171 +76,11 @@
       ]
     },
     {
-      "id": "coordination",
+      "id": "difficulty",
       "type": "scale",
       "text": {
-        "es": "¿Hacía falta coordinarse para ganar?",
-        "en": "Did you need to coordinate to win?"
-      },
-      "hint": {
-        "es": "Si jugaste solo, piensa en si había que planear.",
-        "en": "If you played solo, think about whether you had to plan."
-      },
-      "min": 1,
-      "max": 5,
-      "minLabel": {
-        "es": "Cada uno a lo suyo",
-        "en": "Everyone did their own thing"
-      },
-      "maxLabel": {
-        "es": "Sin plan, imposible",
-        "en": "Impossible without a plan"
-      }
-    },
-    {
-      "id": "strategy",
-      "type": "multi",
-      "text": {
-        "es": "¿Qué hicisteis a propósito?",
-        "en": "What did you do on purpose?"
-      },
-      "hint": {
-        "es": "Marca todo lo que buscasteis, aunque no saliera.",
-        "en": "Tick everything you tried, even if it didn't work."
-      },
-      "options": [
-        {
-          "es": "Matar primero al tótem",
-          "en": "Kill the totem first"
-        },
-        {
-          "es": "Rodear al escarabajo o hacerle chocar contra el borde",
-          "en": "Flank the beetle or crash it into the edge"
-        },
-        {
-          "es": "Esperar a que el escudero abriera la guardia",
-          "en": "Wait for the shield automaton to open its guard"
-        },
-        {
-          "es": "Decidir quién detonaba a la slime madre y dónde matarla",
-          "en": "Decide who detonates the slime mother and where to kill it"
-        },
-        {
-          "es": "Romper el escudo del golem antes de ir a por sus escoltas",
-          "en": "Break the golem's shield before its escorts"
-        },
-        {
-          "es": "Repartirnos quién iba a por quién",
-          "en": "Split up who goes after whom"
-        },
-        {
-          "es": "Preparar y detonar entre dos",
-          "en": "Set up and detonate as a pair"
-        },
-        {
-          "es": "Nada, a lo loco",
-          "en": "Nothing, just winging it"
-        }
-      ]
-    },
-    {
-      "id": "enemy-plan",
-      "type": "multi",
-      "text": {
-        "es": "¿Qué enemigo te obligó a cambiar de plan?",
-        "en": "Which enemy made you change your plan?"
-      },
-      "hint": {
-        "es": "Los que no podías atacar sin pensar.",
-        "en": "The ones you couldn't just attack without thinking."
-      },
-      "options": [
-        {
-          "es": "Escarabajo",
-          "en": "Beetle"
-        },
-        {
-          "es": "Escarabajo diamante",
-          "en": "Diamond beetle"
-        },
-        {
-          "es": "Autómata escudero",
-          "en": "Shield automaton"
-        },
-        {
-          "es": "Slime madre",
-          "en": "Slime mother"
-        },
-        {
-          "es": "Tótem",
-          "en": "Totem"
-        },
-        {
-          "es": "Golem menor",
-          "en": "Lesser golem"
-        },
-        {
-          "es": "El golem",
-          "en": "The golem"
-        },
-        {
-          "es": "Ninguno",
-          "en": "None"
-        }
-      ]
-    },
-    {
-      "id": "enemy-unfair",
-      "type": "multi",
-      "text": {
-        "es": "¿Alguno te pareció injusto o confuso?",
-        "en": "Did any of them feel unfair or confusing?"
-      },
-      "options": [
-        {
-          "es": "Escarabajo",
-          "en": "Beetle"
-        },
-        {
-          "es": "Escarabajo diamante",
-          "en": "Diamond beetle"
-        },
-        {
-          "es": "Autómata escudero",
-          "en": "Shield automaton"
-        },
-        {
-          "es": "Slime madre",
-          "en": "Slime mother"
-        },
-        {
-          "es": "Tótem",
-          "en": "Totem"
-        },
-        {
-          "es": "Golem menor",
-          "en": "Lesser golem"
-        },
-        {
-          "es": "El golem",
-          "en": "The golem"
-        },
-        {
-          "es": "Ninguno",
-          "en": "None"
-        }
-      ]
-    },
-    {
-      "id": "diff-hanabi",
-      "type": "scale",
-      "text": {
-        "es": "¿Cómo de difícil es jugar bien con Hanabi?",
-        "en": "How hard is it to play Hanabi well?"
-      },
-      "hint": {
-        "es": "Si no lo jugaste, déjala en blanco.",
-        "en": "If you didn't play them, leave it blank."
+        "es": "¿Qué tal la dificultad, para los que erais?",
+        "en": "How was the difficulty, for the number of you?"
       },
       "min": 1,
       "max": 5,
@@ -251,182 +91,18 @@
       "maxLabel": {
         "es": "Muy difícil",
         "en": "Very hard"
-      }
-    },
-    {
-      "id": "diff-nobi",
-      "type": "scale",
-      "text": {
-        "es": "¿Y con Nobi?",
-        "en": "And Nobi?"
       },
       "hint": {
-        "es": "Si no lo jugaste, déjala en blanco.",
-        "en": "If you didn't play them, leave it blank."
-      },
-      "min": 1,
-      "max": 5,
-      "minLabel": {
-        "es": "Muy fácil",
-        "en": "Very easy"
-      },
-      "maxLabel": {
-        "es": "Muy difícil",
-        "en": "Very hard"
+        "es": "El 3 es un reto justo.",
+        "en": "3 is a fair challenge."
       }
     },
     {
-      "id": "diff-dedalo",
-      "type": "scale",
-      "text": {
-        "es": "¿Y con Dédalo?",
-        "en": "And Dédalo?"
-      },
-      "hint": {
-        "es": "Si no lo jugaste, déjala en blanco.",
-        "en": "If you didn't play them, leave it blank."
-      },
-      "min": 1,
-      "max": 5,
-      "minLabel": {
-        "es": "Muy fácil",
-        "en": "Very easy"
-      },
-      "maxLabel": {
-        "es": "Muy difícil",
-        "en": "Very hard"
-      }
-    },
-    {
-      "id": "diff-lorelei",
-      "type": "scale",
-      "text": {
-        "es": "¿Y con Lorelei?",
-        "en": "And Lorelei?"
-      },
-      "hint": {
-        "es": "Si no lo jugaste, déjala en blanco.",
-        "en": "If you didn't play them, leave it blank."
-      },
-      "min": 1,
-      "max": 5,
-      "minLabel": {
-        "es": "Muy fácil",
-        "en": "Very easy"
-      },
-      "maxLabel": {
-        "es": "Muy difícil",
-        "en": "Very hard"
-      }
-    },
-    {
-      "id": "balance",
+      "id": "waves",
       "type": "multi",
       "text": {
-        "es": "¿Algún personaje demasiado fuerte o demasiado flojo?",
-        "en": "Any character too strong or too weak?"
-      },
-      "hint": {
-        "es": "Marca todo lo que quieras.",
-        "en": "Tick as many as you like."
-      },
-      "options": [
-        {
-          "es": "Hanabi, demasiado fuerte",
-          "en": "Hanabi, too strong"
-        },
-        {
-          "es": "Hanabi, floja",
-          "en": "Hanabi, too weak"
-        },
-        {
-          "es": "Nobi, demasiado fuerte",
-          "en": "Nobi, too strong"
-        },
-        {
-          "es": "Nobi, floja",
-          "en": "Nobi, too weak"
-        },
-        {
-          "es": "Dédalo, demasiado fuerte",
-          "en": "Dédalo, too strong"
-        },
-        {
-          "es": "Dédalo, flojo",
-          "en": "Dédalo, too weak"
-        },
-        {
-          "es": "Lorelei, demasiado fuerte",
-          "en": "Lorelei, too strong"
-        },
-        {
-          "es": "Lorelei, floja",
-          "en": "Lorelei, too weak"
-        },
-        {
-          "es": "Todo equilibrado",
-          "en": "All balanced"
-        }
-      ]
-    },
-    {
-      "id": "core-feel",
-      "type": "choice",
-      "text": {
-        "es": "Tu núcleo (Tamaya, Cerco, Circuito o Canto), ¿cuánto pesaba en la partida?",
-        "en": "Your character's core: how much did it matter in the match?"
-      },
-      "options": [
-        {
-          "es": "Era lo mejor de la partida",
-          "en": "It was the best part of the match"
-        },
-        {
-          "es": "Se notaba, pero sin más",
-          "en": "Noticeable, nothing special"
-        },
-        {
-          "es": "Apenas lo notaba",
-          "en": "Barely noticed it"
-        },
-        {
-          "es": "Casi nunca se llenaba",
-          "en": "It hardly ever filled up"
-        },
-        {
-          "es": "No sé qué es",
-          "en": "I don't know what it is"
-        }
-      ]
-    },
-    {
-      "id": "boss-difficulty",
-      "type": "scale",
-      "text": {
-        "es": "¿Qué tal la dificultad del golem?",
-        "en": "How hard was the golem?"
-      },
-      "hint": {
-        "es": "El 3 es un reto justo. Si no llegasteis, déjala en blanco.",
-        "en": "3 is a fair challenge. Leave it blank if you didn't reach it."
-      },
-      "min": 1,
-      "max": 5,
-      "minLabel": {
-        "es": "Muy fácil",
-        "en": "Very easy"
-      },
-      "maxLabel": {
-        "es": "Muy difícil",
-        "en": "Very hard"
-      }
-    },
-    {
-      "id": "boss-fight",
-      "type": "multi",
-      "text": {
-        "es": "Contra el golem…",
-        "en": "Against the golem…"
+        "es": "Las oleadas…",
+        "en": "The waves…"
       },
       "hint": {
         "es": "Marca lo que sea verdad para ti.",
@@ -434,140 +110,234 @@
       },
       "options": [
         {
-          "es": "Sabía a quién iba (el círculo naranja)",
-          "en": "I knew who it was after (the orange circle)"
+          "es": "Veía venir los grupos (el aviso de entrada)",
+          "en": "I saw the groups coming (the entry warning)"
         },
         {
-          "es": "Notaba cuándo se quedaba INMUNE",
-          "en": "I noticed when it went IMMUNE"
+          "es": "Había momentos para respirar",
+          "en": "There were moments to breathe"
         },
         {
-          "es": "Sabíamos con qué elemento romper su escudo",
-          "en": "We knew which element breaks its shield"
+          "es": "Demasiados enemigos a la vez",
+          "en": "Too many enemies at once"
         },
         {
-          "es": "Sus escoltas nos separaban",
-          "en": "Its escorts split us up"
+          "es": "Se hacían repetitivas",
+          "en": "They got repetitive"
         },
         {
-          "es": "Se hizo largo",
-          "en": "It dragged on"
-        },
-        {
-          "es": "Se hizo corto",
-          "en": "It was over too fast"
-        },
-        {
-          "es": "No llegué al golem",
-          "en": "I didn't reach the golem"
+          "es": "El principio cuesta más que antes",
+          "en": "The start is harder than before"
         }
       ]
     },
     {
-      "id": "together",
-      "type": "multi",
+      "id": "plates",
+      "type": "choice",
       "text": {
-        "es": "¿Qué te sirvió para jugar en grupo?",
-        "en": "What helped you play as a group?"
+        "es": "Las dos placas, a mitad de partida…",
+        "en": "The twin plates, mid-match…"
       },
       "options": [
         {
-          "es": "Las flechas hacia los compañeros",
-          "en": "Arrows pointing to teammates"
+          "es": "Las ganamos",
+          "en": "We won them"
         },
         {
-          "es": "El panel del grupo (vida y derribados)",
-          "en": "The group panel (health and downed)"
+          "es": "Se entendía, pero las perdimos",
+          "en": "It was clear, but we lost them"
         },
         {
-          "es": "Mirar a un compañero mientras estaba derribado",
-          "en": "Watching a teammate while I was downed"
+          "es": "No entendí qué había que hacer",
+          "en": "I didn't get what to do"
         },
         {
-          "es": "La campana y el aviso cuando alguien cae",
-          "en": "The bell and alert when someone goes down"
-        },
-        {
-          "es": "Ver los efectos de los demás más suaves",
-          "en": "Teammates' effects being softer"
-        },
-        {
-          "es": "Nada de esto / jugué solo",
-          "en": "None of these / I played solo"
+          "es": "No salieron / no llegamos",
+          "en": "They didn't show up / we didn't get there"
         }
       ]
     },
     {
-      "id": "lag-ip",
-      "type": "scale",
-      "text": {
-        "es": "Si entraste como invitado por IP: ¿lo que hacías se sentía al instante?",
-        "en": "If you joined as a guest over IP: did your actions feel instant?"
-      },
-      "hint": {
-        "es": "Si fuiste anfitrión, jugaste solo o no entraste por IP, déjala en blanco.",
-        "en": "Leave it blank if you hosted, played solo or didn't join over IP."
-      },
-      "min": 1,
-      "max": 5,
-      "minLabel": {
-        "es": "Mucho retraso",
-        "en": "Very laggy"
-      },
-      "maxLabel": {
-        "es": "Al instante",
-        "en": "Instant"
-      }
-    },
-    {
-      "id": "lag-steam",
-      "type": "scale",
-      "text": {
-        "es": "Si entraste como invitado por Steam: ¿lo que hacías se sentía al instante?",
-        "en": "If you joined as a guest through Steam: did your actions feel instant?"
-      },
-      "hint": {
-        "es": "Si fuiste anfitrión, jugaste solo o no entraste por Steam, déjala en blanco.",
-        "en": "Leave it blank if you hosted, played solo or didn't join through Steam."
-      },
-      "min": 1,
-      "max": 5,
-      "minLabel": {
-        "es": "Mucho retraso",
-        "en": "Very laggy"
-      },
-      "maxLabel": {
-        "es": "Al instante",
-        "en": "Instant"
-      }
-    },
-    {
-      "id": "language",
+      "id": "boss-mechanics",
       "type": "multi",
       "text": {
-        "es": "Sobre el idioma del juego…",
-        "en": "About the game's language…"
+        "es": "Contra el golem…",
+        "en": "Against the golem…"
+      },
+      "hint": {
+        "es": "Si no llegasteis, déjala en blanco.",
+        "en": "Leave it blank if you didn't reach it."
       },
       "options": [
         {
-          "es": "Jugué en español",
-          "en": "I played in Spanish"
+          "es": "Se entendía la Losa (juntaos)",
+          "en": "The Slab was clear (stack up)"
         },
         {
-          "es": "Jugué en inglés",
-          "en": "I played in English"
+          "es": "Se entendían los Manantiales (dividíos)",
+          "en": "The Springs were clear (split up)"
         },
         {
-          "es": "Vi textos sin traducir",
-          "en": "I saw untranslated text"
+          "es": "Se entendía el Pararrayos (separaos)",
+          "en": "The Lightning Rods were clear (spread out)"
         },
         {
-          "es": "Vi textos que no cabían o se cortaban",
-          "en": "I saw text that didn't fit or was cut off"
+          "es": "Aprovechábamos las ventanas para pegarle",
+          "en": "We used the windows to hit it"
         },
         {
-          "es": "Alguna traducción sonaba rara",
-          "en": "Some translation sounded odd"
+          "es": "Alguna mecánica me pareció injusta",
+          "en": "Some mechanic felt unfair"
+        },
+        {
+          "es": "Se notaba el cambio de fase (sus colores)",
+          "en": "The phase change showed (its colours)"
+        }
+      ]
+    },
+    {
+      "id": "boss-length",
+      "type": "choice",
+      "text": {
+        "es": "La pelea con el golem se hizo…",
+        "en": "The golem fight felt…"
+      },
+      "options": [
+        {
+          "es": "Larga",
+          "en": "Long"
+        },
+        {
+          "es": "Justa",
+          "en": "About right"
+        },
+        {
+          "es": "Corta",
+          "en": "Short"
+        },
+        {
+          "es": "No llegamos",
+          "en": "We didn't reach it"
+        }
+      ]
+    },
+    {
+      "id": "ultimate",
+      "type": "choice",
+      "text": {
+        "es": "La ulti de Hanabi (Tamaya)…",
+        "en": "Hanabi's ultimate (Tamaya)…"
+      },
+      "options": [
+        {
+          "es": "Es lo mejor de la partida",
+          "en": "It's the best part of the match"
+        },
+        {
+          "es": "Mola, pero tapa demasiado la pelea",
+          "en": "It's cool, but it hides the fight too much"
+        },
+        {
+          "es": "Pasa demasiado rápido",
+          "en": "It goes by too fast"
+        },
+        {
+          "es": "Me molestan los destellos",
+          "en": "The flashes bother me"
+        },
+        {
+          "es": "No la vi o no jugué con Hanabi",
+          "en": "I didn't see it or didn't play Hanabi"
+        }
+      ]
+    },
+    {
+      "id": "kit-upgrades",
+      "type": "multi",
+      "text": {
+        "es": "El kit y las mejoras…",
+        "en": "The kit and the upgrades…"
+      },
+      "hint": {
+        "es": "Marca todo lo que quieras.",
+        "en": "Tick as many as you like."
+      },
+      "options": [
+        {
+          "es": "Prefiero empezar con todo el kit",
+          "en": "I prefer starting with the whole kit"
+        },
+        {
+          "es": "Echo de menos elegir habilidades",
+          "en": "I miss picking skills"
+        },
+        {
+          "es": "Las mejoras nuevas cambian cómo juego",
+          "en": "The new upgrades change how I play"
+        },
+        {
+          "es": "Las cartas se repiten demasiado",
+          "en": "The cards repeat too much"
+        },
+        {
+          "es": "Cogí una mejora dúo",
+          "en": "I picked a duo upgrade"
+        },
+        {
+          "es": "Alguna no hace lo que dice",
+          "en": "Some don't do what they say"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "type": "multi",
+      "text": {
+        "es": "El aspecto nuevo (luz, contornos, sombras)…",
+        "en": "The new look (light, outlines, shadows)…"
+      },
+      "options": [
+        {
+          "es": "Se ve mucho mejor",
+          "en": "It looks much better"
+        },
+        {
+          "es": "Cuesta leer los avisos de los enemigos",
+          "en": "Enemy warnings are hard to read"
+        },
+        {
+          "es": "Hay demasiado brillo",
+          "en": "There's too much glow"
+        },
+        {
+          "es": "Está demasiado oscuro",
+          "en": "It's too dark"
+        },
+        {
+          "es": "No noté la diferencia",
+          "en": "I didn't notice a difference"
+        }
+      ]
+    },
+    {
+      "id": "hits",
+      "type": "choice",
+      "text": {
+        "es": "Los golpes (retroceso, parones, temblor)…",
+        "en": "The hits (recoil, hit-stop, shake)…"
+      },
+      "options": [
+        {
+          "es": "Tienen más peso y me gusta",
+          "en": "They have more weight and I like it"
+        },
+        {
+          "es": "Tienen peso, pero tiembla o se para demasiado",
+          "en": "They have weight, but it shakes or stops too much"
+        },
+        {
+          "es": "No noté nada",
+          "en": "I didn't notice anything"
         }
       ]
     },
@@ -576,7 +346,7 @@
       "type": "multi",
       "text": {
         "es": "¿Tuviste algún problema?",
-        "en": "Did you run into any problems?"
+        "en": "Did you have any problems?"
       },
       "hint": {
         "es": "Marca todos los que quieras.",
@@ -584,32 +354,32 @@
       },
       "options": [
         {
-          "es": "Lag o desconexiones",
-          "en": "Lag or disconnects"
+          "es": "Va lento o a tirones con muchos enemigos",
+          "en": "Slow or stuttering with lots of enemies"
         },
         {
-          "es": "No pude unirme o invitar por Steam",
-          "en": "I couldn't join or invite through Steam"
+          "es": "Tirones durante la ulti",
+          "en": "Stutters during the ultimate"
+        },
+        {
+          "es": "Lag o desconexiones",
+          "en": "Lag or disconnections"
         },
         {
           "es": "Me dieron golpes que había esquivado",
-          "en": "I got hit by attacks I had dodged"
+          "en": "I got hit by things I had dodged"
+        },
+        {
+          "es": "No pude unirme o invitar",
+          "en": "I couldn't join or invite"
         },
         {
           "es": "El juego se cerró",
           "en": "The game crashed"
         },
         {
-          "es": "Va lento o a tirones",
-          "en": "It runs slow or stutters"
-        },
-        {
-          "es": "Algo no hacía lo que decía su descripción",
-          "en": "Something didn't do what its description said"
-        },
-        {
-          "es": "Ninguno",
-          "en": "None"
+          "es": "Vi textos sin traducir o cortados",
+          "en": "I saw untranslated or cut-off text"
         }
       ]
     },
@@ -618,7 +388,7 @@
       "type": "scale",
       "text": {
         "es": "¿Con qué ganas jugarías otra partida ahora mismo?",
-        "en": "How keen are you to play another match right now?"
+        "en": "How much do you want to play another match right now?"
       },
       "min": 1,
       "max": 5,
@@ -634,14 +404,14 @@
     {
       "id": "improve",
       "type": "text",
-      "maxLength": 1000,
       "text": {
         "es": "¿Qué notaste raro o qué cambiarías?",
         "en": "What felt off, or what would you change?"
       },
+      "maxLength": 1000,
       "placeholder": {
-        "es": "Un enemigo, un personaje, el golem, el lag, un texto…",
-        "en": "An enemy, a character, the golem, the lag, a text…"
+        "es": "La ulti, el golem, las placas, una mejora, el rendimiento, un texto…",
+        "en": "The ultimate, the golem, the plates, an upgrade, performance, a text…"
       }
     }
   ]

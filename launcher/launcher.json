@@ -1,17 +1,17 @@
 {
   "announcements": [
     {
-      "id": "build-0.0.8",
+      "id": "build-0.0.9-dev.1",
       "level": "info",
-      "title": { "es": "¡Ya está la 0.0.8! Enemigos con intención", "en": "0.0.8 is out! Enemies with intent" },
+      "title": { "es": "0.0.9 dev.1 · Primera luz: build de prueba", "en": "0.0.9 dev.1 · First Light: test build" },
       "message": {
-        "es": "Cuatro personajes nuevos, un golem que va a por ti y amigos lejos que juegan como si estuvieran al lado. Actualiza en Inicio: hay misiones y encuesta nuevas.",
-        "en": "Four new characters, a golem that comes for you and faraway friends who play as if they were next to you. Update from Home: new missions and survey."
+        "es": "La arena tiene luz propia, Hanabi estrena la primera ultimate y el golem pide jugar en equipo. Es una build de prueba: cada partida guarda en tu PC un registro sin datos personales (Ctrl+F11 abre la carpeta). Actualiza en Inicio: hay misiones y encuesta nuevas.",
+        "en": "The arena has its own light, Hanabi debuts the first ultimate and the golem asks for teamwork. It's a test build: each match saves a log on your PC with no personal data (Ctrl+F11 opens the folder). Update from Home: new missions and survey."
       },
       "url": "https://discord.gg/qwxxSMsT9Z",
       "linkText": { "es": "Contadlo en Discord", "en": "Tell us on Discord" },
-      "startsUtc": "2026-11-21T00:00:00+00:00",
-      "endsUtc": "2026-12-06T23:59:00+00:00",
+      "startsUtc": "2026-12-10T00:00:00+00:00",
+      "endsUtc": "2026-12-31T23:59:00+00:00",
       "dismissible": true
     }
   ],

@@ -1,288 +1,305 @@
 {
-  "id": "pre3-0.0.8",
+  "id": "dev1-0.0.9",
   "title": {
-    "es": "Misiones de la 0.0.8",
-    "en": "0.0.8 missions"
+    "es": "Misiones de la 0.0.9 dev.1",
+    "en": "0.0.9 dev.1 missions"
   },
   "intro": {
-    "es": "Más difíciles que las de la 0.0.7: dominad a los cuatro personajes, leed a los enemigos y tumbad al golem sin desperdiciar aturdimientos. Se marcan solas; lo hecho con trucos no cuenta.",
-    "en": "Tougher than 0.0.7's: master all four characters, read the enemies and take down the golem without wasting stuns. They tick themselves off; anything done with cheats doesn't count."
+    "es": "Para probar lo nuevo: la ulti de Hanabi, las placas, el golem por fases, el kit desde el principio y las mejoras nuevas. Se marcan solas; lo hecho con trucos no cuenta.",
+    "en": "To try what's new: Hanabi's ultimate, the plates, the golem's phases, the kit from the start and the new upgrades. They tick themselves off; anything done with cheats doesn't count."
   },
-  "minGameVersion": "0.0.8-prototype.3",
-  "endsUtc": "2026-12-06T23:59:00+00:00",
+  "minGameVersion": "0.0.9-dev.1",
+  "endsUtc": "2026-12-31T23:59:00+00:00",
   "discordWebhookUrl": "pw1:kLQ0Uhc-3w2F9PUteKXDmc0e5NysioDUdomULlWNZL5v_1ZlWz-_ZQTglBhRrLzug1VYsDl9KvujfLn_8Oph6LioNGuUDu9UiKQMJIFLiajXXI3UG6bl9nj_L9vfie7RNTzwYcdbKfeMEhTDn0XFd5fTs0a4kKWbhyM8DyO00jigHFqZonLO",
   "missions": [
     {
-      "id": "polvora",
+      "id": "tamaya-x10",
       "title": {
-        "es": "Haz saltar Pólvora 5 veces en una partida",
-        "en": "Trigger Hanabi's passive 5 times in one match"
+        "es": "Haz una Tamaya de ×10 o más",
+        "en": "Land a Tamaya of ×10 or more"
       },
       "hint": {
-        "es": "Con Hanabi, detona tu fuego justo cuando sale «+3!» con chispas doradas.",
-        "en": "As Hanabi, detonate your fire right when \"+3!\" shows with golden sparks."
+        "es": "Con Hanabi y la ulti en «Completa» o «Corta», lanza Tamaya sobre un grupo grande. Cuenta el «×N» de tu pantalla.",
+        "en": "As Hanabi, with the ultimate on Full or Short, cast Tamaya into a big group. The «×N» on your screen counts."
       },
       "goal": {
-        "event": "passive",
+        "event": "ultimate",
         "where": {
-          "passive": "passive_polvora",
-          "count": {
-            ">=": 5
-          }
-        },
-        "scope": "match"
-      },
-      "check": {
-        "es": "¿Se veía bien cuándo estaba «a punto»?",
-        "en": "Was it clear when it was primed?"
-      }
-    },
-    {
-      "id": "fuego-campo",
-      "title": {
-        "es": "Haz saltar Fuego de campo 8 veces en una partida",
-        "en": "Trigger Nobi's passive 8 times in one match"
-      },
-      "hint": {
-        "es": "Con Nobi, haz que los enemigos prendidos crucen tu rastro: el fuego salta al de al lado.",
-        "en": "As Nobi, get burning enemies to cross your trail: the fire jumps to the next one."
-      },
-      "goal": {
-        "event": "passive",
-        "where": {
-          "passive": "passive_field_fire",
-          "count": {
-            ">=": 8
-          }
-        },
-        "scope": "match"
-      }
-    },
-    {
-      "id": "red",
-      "title": {
-        "es": "Haz saltar la Red 10 veces en una partida",
-        "en": "Trigger Dédalo's passive 10 times in one match"
-      },
-      "hint": {
-        "es": "Con Dédalo, provoca reacciones junto a tus relés para recuperar recargas.",
-        "en": "As Dédalo, set off reactions next to your relays to win back cooldowns."
-      },
-      "goal": {
-        "event": "passive",
-        "where": {
-          "passive": "passive_red",
-          "count": {
+          "ultimate": "tamaya",
+          "bursts": {
             ">=": 10
           }
         },
         "scope": "match"
+      },
+      "check": {
+        "es": "¿Se veía bien toda la secuencia, de la pose al último estallido?",
+        "en": "Could you follow the whole sequence, from the pose to the last burst?"
       }
     },
     {
-      "id": "embrujo",
+      "id": "placas",
       "title": {
-        "es": "Embelesa a 6 enemigos en una partida",
-        "en": "Enthrall 6 enemies in one match"
+        "es": "Ganad el evento de las dos placas",
+        "en": "Win the twin plates event"
       },
       "hint": {
-        "es": "Con Lorelei, deja tu Señuelo donde vienen los enemigos: quedan embelesados al llegar.",
-        "en": "As Lorelei, drop your Decoy in the enemies' path: they're enthralled when they reach it."
+        "es": "A mitad de partida salen dos placas: pisadlas hasta llenarlas antes de que se apaguen. Solo, ve de una a otra.",
+        "en": "Mid-match two plates appear: stand on them until both fill before they go out. Solo, run between them."
       },
       "goal": {
-        "event": "passive",
+        "event": "plates",
         "where": {
-          "passive": "passive_embrujo",
-          "count": {
-            ">=": 6
-          }
-        },
-        "scope": "match"
-      }
-    },
-    {
-      "id": "golem-limpio",
-      "title": {
-        "es": "Tumbad al golem en menos de 3 min sin aturdirlo de más",
-        "en": "Down the golem in under 3 min without over-stunning it"
-      },
-      "hint": {
-        "es": "En los resultados, «Controlado» por debajo del 25 %. Si lo aturdís sin parar se vuelve INMUNE: guardad los aturdimientos para cuando importan.",
-        "en": "In the results, \"Controlled\" under 25%. Stun it nonstop and it goes IMMUNE: save stuns for when they matter."
-      },
-      "goal": {
-        "event": "match_summary",
-        "where": {
-          "boss_defeated": true,
-          "boss_s": {
-            "<=": 180
-          },
-          "boss_control_s": {
-            "<=": 45
-          }
+          "result": "won"
         },
         "scope": "match"
       },
       "check": {
-        "es": "¿Os coordinasteis para aturdirlo en el momento justo?",
-        "en": "Did you coordinate to stun it at the right time?"
+        "es": "¿Se entendía qué había que hacer?",
+        "en": "Was it clear what to do?"
       }
     },
     {
-      "id": "sin-caer",
+      "id": "losa",
       "title": {
-        "es": "Gana una partida en grupo sin caer ni una vez",
-        "en": "Win a group match without going down once"
+        "es": "Sostened la Losa del golem",
+        "en": "Hold up the golem's Slab"
       },
       "hint": {
-        "es": "De principio a fin, jefe incluido.",
-        "en": "From start to finish, boss included."
+        "es": "En la fase de fuego: todos los que estéis en pie, dentro del círculo de la losa cuando caiga.",
+        "en": "In the fire phase: everyone still standing, inside the slab's circle when it lands."
       },
       "allowSolo": false,
       "goal": {
-        "event": "match_summary",
+        "event": "boss_mechanic",
         "where": {
-          "result": "victory",
-          "downed": 0
+          "mechanic": "slab",
+          "result": "ok"
         },
-        "scope": "match"
+        "scope": "set"
+      },
+      "check": {
+        "es": "¿Se entendía que había que juntarse?",
+        "en": "Was it clear you had to stack up?"
       }
     },
     {
-      "id": "dificil",
+      "id": "pararrayos",
       "title": {
-        "es": "Gana una partida con Nobi o con Dédalo",
-        "en": "Win a match as Nobi or Dédalo"
+        "es": "Que el Pararrayos no alcance a nadie",
+        "en": "Let the Lightning Rods strike nobody"
       },
       "hint": {
-        "es": "Los dos tienen dificultad 3 en la sala: piden preparar antes de pegar.",
-        "en": "Both are difficulty 3 in the lobby: they need setting up before they hit."
+        "es": "En la fase eléctrica, uno o dos de vosotros llevan un aro: que nadie se meta en el aro de otro.",
+        "en": "In the electric phase, one or two of you carry a ring: nobody steps into someone else's ring."
+      },
+      "allowSolo": false,
+      "goal": {
+        "event": "boss_mechanic",
+        "where": {
+          "mechanic": "rod",
+          "result": "ok"
+        },
+        "scope": "set"
+      },
+      "check": {
+        "es": "¿Se entendía que había que separarse?",
+        "en": "Was it clear you had to spread out?"
+      }
+    },
+    {
+      "id": "manantiales",
+      "title": {
+        "es": "Romped los dos Manantiales a tiempo",
+        "en": "Break both Springs in time"
+      },
+      "hint": {
+        "es": "En la fase de agua salen dos manantiales en lados opuestos: rompedlos casi a la vez o el roto vuelve a salir.",
+        "en": "In the water phase two springs rise on opposite sides: break them almost together or the broken one rises again."
+      },
+      "goal": {
+        "event": "boss_mechanic",
+        "where": {
+          "mechanic": "springs",
+          "result": "ok"
+        },
+        "scope": "set"
+      },
+      "check": {
+        "es": "¿Se veía cuánto tiempo quedaba para el segundo?",
+        "en": "Could you see how long was left for the second one?"
+      }
+    },
+    {
+      "id": "golem-v3",
+      "title": {
+        "es": "Derrotad al golem en sus tres fases",
+        "en": "Defeat the golem through its three phases"
+      },
+      "hint": {
+        "es": "Fuego, agua y electricidad: cada fase trae su mecánica de grupo y, bien hecha, una ventana para pegarle.",
+        "en": "Fire, water and electricity: each phase brings its group mechanic and, done right, a window to hit it."
       },
       "goal": {
         "event": "match_summary",
         "where": {
-          "result": "victory",
-          "character": [
-            "nobi",
-            "dedalo"
-          ]
+          "boss_defeated": true
         },
         "scope": "match"
       },
       "check": {
-        "es": "¿La dificultad de la sala te pareció justa?",
-        "en": "Did the lobby difficulty feel right?"
+        "es": "¿La pelea duró lo justo?",
+        "en": "Did the fight last about right?"
       }
     },
     {
-      "id": "totems",
+      "id": "nivel-3",
       "title": {
-        "es": "Acabad con los tres tótems de una partida",
-        "en": "Destroy all three totems in one match"
+        "es": "Sube una habilidad a nivel 3",
+        "en": "Raise a skill to level 3"
       },
       "hint": {
-        "es": "Salen a los 4:00, 7:00 y 8:30. Apágalos con una reacción y rematadlos antes que a su grupo.",
-        "en": "They show up at 4:00, 7:00 and 8:30. Shut them off with a reaction and finish them before their pack."
+        "es": "Ya empiezas con todo tu kit: las ofertas traen sus niveles y mejoras. Elige el nivel 2 y el 3 de la misma.",
+        "en": "You now start with your whole kit: offers bring its levels and upgrades. Pick levels 2 and 3 of the same skill."
       },
       "goal": {
-        "event": "enemy_killed",
+        "event": "skill_gained",
         "where": {
-          "enemy": "totem"
+          "ability_level": 3
         },
-        "count": 3,
-        "scope": "match"
-      }
-    },
-    {
-      "id": "elites",
-      "title": {
-        "es": "Remata tú a 3 élites",
-        "en": "Land the killing blow on 3 elites"
-      },
-      "hint": {
-        "es": "Escarabajos diamante (punto débil en la espalda) y slimes madre.",
-        "en": "Diamond beetles (weak spot on the back) and slime mothers."
-      },
-      "goal": {
-        "event": "enemy_killed",
-        "where": {
-          "enemy": [
-            "beetle_diamond",
-            "slime_mother"
-          ],
-          "by": "me"
-        },
-        "count": 3,
         "scope": "set"
+      },
+      "check": {
+        "es": "¿Te gusta empezar con todo el kit?",
+        "en": "Do you like starting with your whole kit?"
       }
     },
     {
-      "id": "escudero",
+      "id": "mejoras-nuevas",
       "title": {
-        "es": "Remata a 5 autómatas escuderos con una reacción",
-        "en": "Finish off 5 shield automatons with a reaction"
+        "es": "Coge 5 mejoras nuevas de la 0.0.9",
+        "en": "Pick 5 upgrades new in 0.0.9"
       },
       "hint": {
-        "es": "Tras atacar abre la guardia y se carga de electricidad: el agua lo electrocuta.",
-        "en": "After attacking it opens its guard and charges with electricity: water electrocutes it."
+        "es": "Cuatro propias de cada personaje, genéricas raras y épicas, Cristal (la de riesgo) y las dúo.",
+        "en": "Four of each character's own, generic rares and epics, Glass (the risky one) and the duos."
       },
       "goal": {
-        "event": "enemy_killed",
+        "event": "upgrade_picked",
         "where": {
-          "enemy": "shield_automaton",
-          "source": "reaction"
+          "upgrade": [
+            "nobi_*",
+            "lorelei_*",
+            "hanabi_*",
+            "dedalo_*",
+            "duo_*",
+            "basic_aim",
+            "basic_cadence",
+            "stat_focus",
+            "aura_faint",
+            "stat_core_spark",
+            "aura_spread",
+            "def_leech",
+            "risk_glass",
+            "aura_chain",
+            "stat_aura_master"
+          ]
         },
         "count": 5,
         "scope": "set"
+      },
+      "check": {
+        "es": "¿Alguna cambió cómo jugabas?",
+        "en": "Did any change how you played?"
       }
     },
     {
-      "id": "duo-grande",
+      "id": "mejora-duo",
       "title": {
-        "es": "Provocad 10 dúos sobre 4 enemigos o más",
-        "en": "Set off 10 duo reactions on 4+ enemies"
+        "es": "Coged una mejora dúo",
+        "en": "Pick a duo upgrade"
       },
       "hint": {
-        "es": "Uno pone su elemento a un grupo y otro lo detona entero.",
-        "en": "One of you coats a pack with your element and the other detonates the lot."
+        "es": "Desde el nivel 6, a 2 o más y con un compañero del elemento que pide: Caldera, Manantial o Tormenta.",
+        "en": "From level 6, with 2 or more and an ally of the element it asks for: Boiler, Spring or Storm."
+      },
+      "allowSolo": false,
+      "goal": {
+        "event": "upgrade_picked",
+        "where": {
+          "rarity": "duo"
+        },
+        "scope": "set"
+      }
+    },
+    {
+      "id": "duos",
+      "title": {
+        "es": "Provocad 15 dúos en una partida",
+        "en": "Set off 15 duo reactions in one match"
+      },
+      "hint": {
+        "es": "Uno pone su elemento y otro lo detona. Cuentan las que preparas y las que detonas.",
+        "en": "One of you applies an element and the other detonates it. Both preparing and detonating count."
       },
       "allowSolo": false,
       "goal": {
         "event": "reaction",
         "where": {
           "duo": true,
-          "me": [
-            "aura",
-            "detonator"
-          ],
-          "targets": {
-            ">=": 4
+          "me": {
+            "!=": "none"
           }
         },
-        "count": 10,
-        "scope": "set"
+        "count": 15,
+        "scope": "match"
       }
     },
     {
-      "id": "steam",
+      "id": "cada-personaje",
       "title": {
-        "es": "Únete a un amigo por Steam",
-        "en": "Join a friend through Steam"
+        "es": "Acaba una partida con cada personaje",
+        "en": "Finish a match with each character"
       },
       "hint": {
-        "es": "Acepta su invitación o pulsa «Unirse a la partida» en tu lista de amigos de Steam.",
-        "en": "Accept their invite or press \"Join Game\" in your Steam friends list."
+        "es": "Nobi, Lorelei, Hanabi y Dédalo: ganada o perdida, pero hasta los resultados.",
+        "en": "Nobi, Lorelei, Hanabi and Dédalo: won or lost, but all the way to the results."
       },
       "goal": {
-        "event": "join_result",
-        "where": {
-          "result": "ok",
-          "target": "steam"
-        }
+        "all": [
+          {
+            "event": "match_summary",
+            "where": {
+              "character": "nobi"
+            },
+            "scope": "set"
+          },
+          {
+            "event": "match_summary",
+            "where": {
+              "character": "lorelei"
+            },
+            "scope": "set"
+          },
+          {
+            "event": "match_summary",
+            "where": {
+              "character": "hanabi"
+            },
+            "scope": "set"
+          },
+          {
+            "event": "match_summary",
+            "where": {
+              "character": "dedalo"
+            },
+            "scope": "set"
+          }
+        ]
       },
       "check": {
-        "es": "¿Se sentía igual de al instante que por IP?",
-        "en": "Did it feel as instant as over IP?"
+        "es": "¿Alguno te pareció mucho más fuerte o más flojo?",
+        "en": "Did any feel much stronger or weaker?"
       }
     }
   ]
