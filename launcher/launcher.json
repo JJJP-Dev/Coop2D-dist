@@ -1,12 +1,12 @@
 {
   "announcements": [
     {
-      "id": "build-0.0.9-dev.1",
+      "id": "build-0.0.9-dev.2",
       "level": "info",
-      "title": { "es": "0.0.9 dev.1 · Primera luz: build de prueba", "en": "0.0.9 dev.1 · First Light: test build" },
+      "title": { "es": "0.0.9 dev.2 · Primera luz: segunda build de prueba", "en": "0.0.9 dev.2 · First Light: second test build" },
       "message": {
-        "es": "La arena tiene luz propia, Hanabi estrena la primera ultimate y el golem pide jugar en equipo. Es una build de prueba: cada partida guarda en tu PC un registro sin datos personales (Ctrl+F11 abre la carpeta). Actualiza en Inicio: hay misiones y encuesta nuevas.",
-        "en": "The arena has its own light, Hanabi debuts the first ultimate and the golem asks for teamwork. It's a test build: each match saves a log on your PC with no personal data (Ctrl+F11 opens the folder). Update from Home: new missions and survey."
+        "es": "Con lo que jugasteis en dev.1: el golem aprieta más en cada fase, la Losa castiga a quien se queda fuera, Dédalo y Lorelei están más equilibrados y las oleadas llegan sin esperas. Sigue guardando el registro de cada partida (Ctrl+F11). Encuesta nueva; las misiones siguen como estaban.",
+        "en": "Built from your dev.1 matches: the golem pushes harder in each phase, the Slab punishes whoever stays outside, Dédalo and Lorelei are better balanced and waves come with no waiting. Each match still saves its log (Ctrl+F11). New survey; missions carry on as they were."
       },
       "url": "https://discord.gg/qwxxSMsT9Z",
       "linkText": { "es": "Contadlo en Discord", "en": "Tell us on Discord" },

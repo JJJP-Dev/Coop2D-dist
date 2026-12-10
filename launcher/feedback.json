@@ -1,12 +1,12 @@
 {
-  "id": "dev1-0.0.9",
+  "id": "dev2-0.0.9",
   "title": {
-    "es": "Tu opinión sobre la 0.0.9 dev.1",
-    "en": "Your thoughts on 0.0.9 dev.1"
+    "es": "Tu opinión sobre la 0.0.9 dev.2",
+    "en": "Your thoughts on 0.0.9 dev.2"
   },
   "intro": {
-    "es": "Luz propia, la primera ulti, un golem de equipo y el kit desde el principio. Son unos 3 minutos: con lo que digáis se cierra la 0.0.9.",
-    "en": "Its own light, the first ultimate, a team golem and the kit from the start. About 3 minutes: your answers shape the final 0.0.9."
+    "es": "Un golem más duro por fases, la onda de la Losa, Dédalo y Lorelei ajustados y oleadas sin esperas. Son unos 3 minutos: con lo que digáis se cierra la 0.0.9.",
+    "en": "A tougher golem in each phase, the Slab's wave, Dédalo and Lorelei tuned and waves with no waiting. About 3 minutes: your answers shape the final 0.0.9."
   },
   "askAfterSession": true,
   "minSessionMinutes": 10,
@@ -132,6 +132,28 @@
       ]
     },
     {
+      "id": "idle",
+      "type": "choice",
+      "text": {
+        "es": "¿Hubo momentos sin nada que hacer?",
+        "en": "Were there moments with nothing to do?"
+      },
+      "options": [
+        {
+          "es": "Nunca",
+          "en": "Never"
+        },
+        {
+          "es": "Alguno",
+          "en": "A few"
+        },
+        {
+          "es": "Muchos",
+          "en": "Lots"
+        }
+      ]
+    },
+    {
       "id": "plates",
       "type": "choice",
       "text": {
@@ -196,6 +218,28 @@
       ]
     },
     {
+      "id": "slab-wave",
+      "type": "choice",
+      "text": {
+        "es": "La onda de la Losa…",
+        "en": "The Slab's wave…"
+      },
+      "hint": {
+        "es": "Solo sale con 3 o 4 jugadores. Si no la viste, déjala en blanco.",
+        "en": "It only happens with 3 or 4 players. Leave it blank if you didn't see it."
+      },
+      "options": [
+        {
+          "es": "Se entendía",
+          "en": "It was clear"
+        },
+        {
+          "es": "Me pilló sin saber por qué",
+          "en": "It hit me and I didn't know why"
+        }
+      ]
+    },
+    {
       "id": "boss-length",
       "type": "choice",
       "text": {
@@ -248,6 +292,58 @@
         {
           "es": "No la vi o no jugué con Hanabi",
           "en": "I didn't see it or didn't play Hanabi"
+        }
+      ]
+    },
+    {
+      "id": "ultimate-hides",
+      "type": "choice",
+      "text": {
+        "es": "Si Tamaya tapa la pelea, ¿es cuando la lanzas tú o cuando la lanza otro?",
+        "en": "If Tamaya hides the fight, is it when you cast it or when someone else does?"
+      },
+      "hint": {
+        "es": "Solo si no te deja ver la pelea. Si no, déjala en blanco.",
+        "en": "Only if it keeps you from seeing the fight. Otherwise, leave it blank."
+      },
+      "options": [
+        {
+          "es": "Cuando la lanzo yo",
+          "en": "When I cast it"
+        },
+        {
+          "es": "Cuando la lanza otro",
+          "en": "When someone else casts it"
+        },
+        {
+          "es": "En los dos casos",
+          "en": "Both"
+        }
+      ]
+    },
+    {
+      "id": "dedalo",
+      "type": "choice",
+      "text": {
+        "es": "Dédalo ahora…",
+        "en": "Dédalo now…"
+      },
+      "hint": {
+        "es": "Si nadie lo llevó, déjala en blanco.",
+        "en": "Leave it blank if nobody played him."
+      },
+      "options": [
+        {
+          "es": "Sigue roto",
+          "en": "Still broken"
+        },
+        {
+          "es": "Está bien",
+          "en": "Feels right"
+        },
+        {
+          "es": "Se queda flojo",
+          "en": "Feels weak"
         }
       ]
     },
